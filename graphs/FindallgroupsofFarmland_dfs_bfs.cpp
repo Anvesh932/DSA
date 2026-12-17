@@ -73,28 +73,16 @@ public:
 };
 
 int main() {
-    
     int m, n;
-    if (!(cin >> m >> n)) {
-        return 0;
-    }
+    cin >> m >> n;
 
     vector<vector<int>> land(m, vector<int>(n));
-    for (int i = 0; i < m; i++) {
-        for (int j = 0; j < n; j++) {
-            cin >> land[i][j];
-        }
-    }
+    for (auto& row : land)
+        for (int& cell : row)
+            cin >> cell;
 
-    Solution solution;
-    vector<vector<int>> result = solution.findFarmland(land);
-
-    for (const auto& farmland : result) {
-        cout << farmland[0] << ' ' << farmland[1] << ' '
-             << farmland[2] << ' ' << farmland[3] << '\n';
-    }
-
-    return 0;
+    for (auto& f : Solution().findFarmland(land))
+        cout << f[0] << " " << f[1] << " " << f[2] << " " << f[3] << "\n";
 }
 
 // void dfs(vector<vector<int>>& land, int i, int j, int& r2, int& c2) {
