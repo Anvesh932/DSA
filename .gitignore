@@ -1,0 +1,13 @@
+# Build artifacts
+*.exe
+*.o
+*.out
+output/
+
+# Editors / tooling
+.vscode/
+.dist/
+.idea/
+
+# Competitive Programming Helper local test data
+.cph/
