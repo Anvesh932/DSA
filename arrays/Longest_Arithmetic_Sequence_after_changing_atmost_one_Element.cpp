@@ -38,7 +38,7 @@ public:
         for (int i = 1; i + 1 < n; i ++) {
             int gap = nums[i + 1] - nums[i - 1];
             if (gap % 2 != 0) {
-                continue; // diff has to be a whole number hence gap/2 can't be odd
+                continue; // diff has to be a whole number hence gap can't be odd
             }
             int diff = gap/2; // (nums[i + 1] - nums[i - 1]) / 2
 
