@@ -51,6 +51,9 @@
 // Input: arr1 = [4,5,8], arr2 = [10,9,1,8], d = 2
 // 1 , 4 , 2 , 3 -  4 3 2 1  
 
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
 
 int solve(vector<int>& arr1, vector<int>& arr2, int d){
     int n = arr1.size();
@@ -72,5 +75,15 @@ int solve(vector<int>& arr1, vector<int>& arr2, int d){
 }
 
 int main(){
+    vector<int> arr1 = {4, 5, 8};
+    vector<int> arr2 = {10, 9, 1, 8};
+    cout << solve(arr1, arr2, 2) << endl;
 
+    arr1 = {1, 4, 2, 3};
+    arr2 = {-4, -3, 6, 10, 20, 30};
+    cout << solve(arr1, arr2, 3) << endl;
+
+    arr1 = {2, 1, 100, 3};
+    arr2 = {-5, -2, 10, -3, 7};
+    cout << solve(arr1, arr2, 6) << endl;
 }
