@@ -1,0 +1,30 @@
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    string trafficSignal(int timer) {
+        if (timer == 0) {
+            return "Green";
+        }
+        else if (timer == 30) {
+            return "Orange";
+        }
+        else if (timer >= 31 && timer <= 90) {
+            return "Red";
+        }
+        else {
+            return "Invalid";
+        }
+    }
+};
+
+int main() {
+    int timer;
+    cin >> timer;
+
+    Solution solution;
+    cout << solution.trafficSignal(timer) << '\n';
+    return 0;
+}
